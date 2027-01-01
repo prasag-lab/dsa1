@@ -13,3 +13,6 @@ All solved problems organized by pattern/category.
 
 ## Boyer–Moore Majority Vote Algorithm
 - [Majority Element II](./LeetCode/Medium/Majority%20Element%20II) - *Medium*
+
+## Dynamic Programming
+- [Maximum Subarray](./LeetCode/Medium/Maximum%20Subarray) - *Medium*
