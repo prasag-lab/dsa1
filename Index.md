@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Arrays & Hashing
+- [Majority Element](./LeetCode/Easy/Majority%20Element) - *Easy*
 - [Remove Element](./LeetCode/Easy/Remove%20Element) - *Easy*
 
 ## Two Pointers
